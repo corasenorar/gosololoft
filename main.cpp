@@ -17,16 +17,32 @@ void count_vowels() {
     (void)vowels;
 }
 
+void fibonacci_step() {
+    int f0 = 0, f1 = 1;
+    for (int i = 0; i < 10; ++i) {
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)f1;
+}
+
+void square_value() {
+    int x = 12;
+    int square = x * x;
+    (void)square;
+}
+
 extern "C" int verdant_grove();
-extern "C" void placid_kite();
-extern "C" void clever_ember();
-extern "C" void prime_haven();
+extern "C" void eager_bridge();
+extern "C" void gentle_harbor();
 
 int main() {
     shift_right();
     count_vowels();
-    placid_kite();
-    clever_ember();
-    prime_haven();
+    fibonacci_step();
+    square_value();
+    eager_bridge();
+    gentle_harbor();
     return verdant_grove();
 }
