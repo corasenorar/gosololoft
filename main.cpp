@@ -1,26 +1,10 @@
 #include <string>
 #include <vector>
 
-void fibonacci_step() {
-    int f0 = 0, f1 = 1;
-    for (int i = 0; i < 10; ++i) {
-        int next = f0 + f1;
-        f0 = f1;
-        f1 = next;
-    }
-    (void)f1;
-}
-
 void shift_right() {
     unsigned int n = 256u;
     unsigned int shifted = n >> 3;
     (void)shifted;
-}
-
-void square_value() {
-    int x = 12;
-    int square = x * x;
-    (void)square;
 }
 
 void count_vowels() {
@@ -34,17 +18,15 @@ void count_vowels() {
 }
 
 extern "C" int verdant_grove();
-extern "C" void noble_signal();
-extern "C" void misty_kite();
-extern "C" void hidden_compass();
+extern "C" void placid_kite();
+extern "C" void clever_ember();
+extern "C" void prime_haven();
 
 int main() {
-    fibonacci_step();
     shift_right();
-    square_value();
     count_vowels();
-    noble_signal();
-    misty_kite();
-    hidden_compass();
+    placid_kite();
+    clever_ember();
+    prime_haven();
     return verdant_grove();
 }
